@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/home"
+        android:icon="@drawable/home"
+        android:title="Home"
+        app:cnb_backgroundColor="@color/blue"
+        app:cnb_iconColor="@color/white"/>
+
+    <item
+        android:id="@+id/search"
+        android:icon="@drawable/compass"
+        android:title="Explorer"
+        app:cnb_backgroundColor="@color/blue"
+        app:cnb_iconColor="@color/white"/>
+
+    <!-- ✅ नवीन जोडलेला Cart/Bookings विभाग -->
+    <item
+        android:id="@+id/cart"
+        android:icon="@drawable/ic_cart"
+        android:title="Bookings"
+        app:cnb_backgroundColor="@color/blue"
+        app:cnb_iconColor="@color/white"/>
+
+    <!-- ✅ Liked Section -->
+    <item
+        android:id="@+id/bookmark"
+        android:icon="@drawable/ic_heart_outline"
+        android:title="Liked"
+        app:cnb_backgroundColor="@color/blue"
+        app:cnb_iconColor="@color/white"/>
+
+    <item
+        android:id="@+id/profile"
+        android:icon="@drawable/user"
+        android:title="Profile"
+        app:cnb_backgroundColor="@color/blue"
+        app:cnb_iconColor="@color/white"/>
+
+</menu>

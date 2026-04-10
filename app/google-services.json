@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "591724454154",
+    "firebase_url": "https://exploreworld-ba270-default-rtdb.firebaseio.com",
+    "project_id": "exploreworld-ba270",
+    "storage_bucket": "exploreworld-ba270.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:591724454154:android:3358435f6449830ffbdaf3",
+        "android_client_info": {
+          "package_name": "com.example.exploreworld"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCIG7C5pd8Cfpef91-zSzOjBxEn8PBlUyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

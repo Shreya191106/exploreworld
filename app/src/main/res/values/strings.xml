@@ -1,0 +1,38 @@
+<!--<resources>-->
+<!--    <string name="app_name">exploreworld</string>-->
+<!--    <string name="explore_the_nworld_with_us">Explore the\nWorld with us</string>-->
+<!--    <string name="lorem_ipsum_dolor_sit_amet_nconsectetur_adipiscing_elit_sed_do_eiusmod_tempor">Lorem ipsum dolor sit amet,\nconsectetur adipiscing elit,sed do eiusmod tempor.</string>-->
+<!--    <string name="get_started">Get Started</string>-->
+<!--    <string name="hiii">Hiii</string>-->
+<!--    <string name="street_address_city">Street,Address,City..</string>-->
+<!--    <string name="search">Search</string>-->
+<!--    <string name="enjoy_your_journet_nwithout_limits">Enjoy your Journet\nwithout limits</string>-->
+<!--    <string name="title">title</string>-->
+<!--    <string name="don_t_have_an_account_register_now">Don\'t have an account? Register now</string>-->
+
+
+<!--    &lt;!&ndash; ✅ ही ओळ ॲड करा &ndash;&gt;-->
+<!--    <string name="share_button_description">Share this tour package</string>-->
+<!--    &lt;!&ndash; strings.xml मध्ये हे बदल करा &ndash;&gt;-->
+<!--    <string name="distance_label">Distance: %d km</string>-->
+<!--</resources>-->
+<resources>
+    <string name="app_name">exploreworld</string>
+    <string name="explore_the_nworld_with_us">Explore the\nWorld with us</string>
+    <string name="lorem_ipsum_dolor_sit_amet_nconsectetur_adipiscing_elit_sed_do_eiusmod_tempor">Lorem ipsum dolor sit amet,\nconsectetur adipiscing elit,sed do eiusmod tempor.</string>
+    <string name="get_started">Get Started</string>
+    <string name="hiii">Hiii</string>
+    <string name="street_address_city">Street,Address,City..</string>
+    <string name="search">Search</string>
+    <string name="enjoy_your_journet_nwithout_limits">Enjoy your Journet\nwithout limits</string>
+    <string name="title">title</string>
+    <string name="don_t_have_an_account_register_now">Don\'t have an account? Register now</string>
+
+    <!-- ✅ ही ओळ बरोबर आहे -->
+    <string name="share_button_description">Share this tour package</string>
+
+    <!-- ✅ येथे %d ऐवजी %s वापरा (सर्वात सुरक्षित पद्धत) -->
+    <string name="distance_label">Distance: %s km</string>
+
+    <!-- In code: getString(R.string.price, 10) -> Success! -->
+</resources>

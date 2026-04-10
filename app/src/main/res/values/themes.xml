@@ -1,0 +1,64 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme: डार्क मोड बंद करण्यासाठी 'Light' थीम वापरली आहे -->
+    <style name="Base.Theme.Exploreworld" parent="Theme.Material3.Light.NoActionBar">
+
+        <!-- 1. Primary Color (ॲपचा मुख्य निळा रंग) -->
+        <item name="colorPrimary">@color/blue</item>
+
+        <!-- 2. ✅ संपूर्ण ॲपसाठी Poppins फॉन्ट लागू केला -->
+        <item name="android:fontFamily">@font/poppins</item>
+
+        <!-- 3. Window Background (स्क्रीनचा बॅकग्राउंड नेहमी पांढरा राहील) -->
+        <item name="android:windowBackground">@color/white</item>
+
+        <!-- 4. Status Bar Color (वरची पट्टी पांढरी करण्यासाठी) -->
+        <item name="android:statusBarColor">@color/white</item>
+
+        <!-- 5. Status Bar Icons Color (आयकॉन नेहमी काळे दिसण्यासाठी) -->
+        <item name="android:windowLightStatusBar">true</item>
+
+    </style>
+
+    <!-- मुख्य थीम जी Base थीम वापरते -->
+    <style name="Theme.Exploreworld" parent="Base.Theme.Exploreworld" />
+
+    <!-- ✅ तुमच्या इतर महत्त्वाच्या स्टाइल्स -->
+
+    <!-- CircleImageView साठी स्टाइल (10dp कॉर्नर) -->
+    <style name="circleImageView" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">10dp</item>
+    </style>
+
+    <!-- CircleImageView साठी स्टाइल (5dp कॉर्नर) -->
+    <style name="circleImageView5dp" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">5dp</item>
+    </style>
+
+    <!-- कार्ड्स किंवा इमेजसाठी राउंडेड कॉर्नर्स स्टाइल -->
+    <style name="roundedCorners">
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="BottomRoundedCorners">
+        <item name="cornerSizeBottomLeft">40dp</item>
+        <item name="cornerSizeBottomRight">40dp</item>
+    </style>
+    <style name="BottomSheetDialogTheme" parent="Theme.Design.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/BottomSheetStyle</item>
+    </style>
+
+    <style name="BottomSheetStyle" parent="Widget.Design.BottomSheet.Modal">
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+    <style name="TransparentDialog" parent="Theme.AppCompat.Light.Dialog.Alert">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowIsFloating">true</item>
+    </style>
+    <style name="RoundedAppearance">
+        <item name="cornerSize">12dp</item>
+        <item name="cornerFamily">rounded</item>
+    </style>
+
+</resources>

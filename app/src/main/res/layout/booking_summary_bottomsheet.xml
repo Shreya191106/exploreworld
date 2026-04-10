@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/white_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+
+        <TextView
+            android:id="@+id/dateSelectorTxt"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/grey_background"
+            android:gravity="center_vertical"
+            android:hint="Select Available Batch Date"
+            android:paddingHorizontal="16dp"
+            android:drawableEnd="@android:drawable/ic_menu_month"
+            android:textColorHint="#757575"
+            android:textColor="@color/black"
+            android:textSize="16sp" />
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginTop="15dp"
+            android:gravity="center_vertical">
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Number of Persons"
+                android:textStyle="bold"
+                android:textColor="@color/black"/>
+            <ImageView android:id="@+id/minusBtn" android:layout_width="35dp" android:layout_height="35dp" android:src="@drawable/minus" />
+            <TextView android:id="@+id/personCountTxt" android:layout_width="40dp" android:layout_height="wrap_content" android:text="1" android:gravity="center" android:textSize="18sp" android:textStyle="bold"/>
+            <ImageView android:id="@+id/plusBtn" android:layout_width="35dp" android:layout_height="35dp" android:src="@drawable/plus" />
+        </LinearLayout>
+
+
+        <RadioGroup
+            android:id="@+id/transportGroup"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp">
+            <RadioButton android:id="@+id/modeBus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Group Bus (+₹1000)"/>
+            <RadioButton android:id="@+id/modeCar" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Private Car (+₹5000)"/>
+            <RadioButton android:id="@+id/modeSelf" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Self-Arrive" android:checked="true"/>
+        </RadioGroup>
+
+
+        <LinearLayout
+            android:id="@+id/busDetailsLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone"
+            android:layout_marginTop="10dp"
+            android:padding="10dp"
+            android:background="@drawable/grey_background">
+
+            <TextView android:id="@+id/vehicleInfoTxt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Vehicle Info" android:textStyle="bold" android:textColor="#1976D2"/>
+
+            <TextView android:id="@+id/infoNoteTxt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Note" android:textSize="11sp"/>
+
+            <Spinner android:id="@+id/pickupSpinner" android:layout_width="match_parent" android:layout_height="45dp" android:layout_marginTop="5dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/seatRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginTop="10dp"/>
+
+            <TextView android:id="@+id/selectedSeatsTxt" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Selected: None" android:layout_marginTop="5dp"/>
+        </LinearLayout>
+
+
+        <TextView
+            android:id="@+id/totalPriceTxt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total: ₹0"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:gravity="center"
+            android:layout_marginTop="20dp"
+            android:textColor="#C62828"/>
+
+        <Button
+            android:id="@+id/proceedToPayBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="PROCEED TO PAY"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#1976D2"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>
